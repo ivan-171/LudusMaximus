@@ -1,0 +1,2 @@
+importScripts('engine.js');let cancelled=false;
+onmessage=async(e)=>{if(e.data.type==='cancel'){cancelled=true;return;}let {world,days}=e.data;cancelled=false;let done=0;try{while(done<days&&!cancelled){let n=Math.min(30,days-done);LI.advance(world,n);done+=n;postMessage({type:'progress',done,total:days,day:world.day,bouts:world.stats.bouts,population:LI.active(world).length});await new Promise(r=>setTimeout(r,0));}LI.validate(world);postMessage({type:'done',world,cancelled});}catch(err){postMessage({type:'error',message:err.message,world});}};
