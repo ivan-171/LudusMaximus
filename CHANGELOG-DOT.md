@@ -19,3 +19,7 @@ QA: tres modos, configuración plegable, siete días de simulación, recarga y r
 ## Iteración 4/10 — v1.4 · Registro de gladiadores
 Listado sobre pergamino, retratos, nombre, escuela de combate, edad, disponibilidad, PWR y victorias/derrotas en renglones compactos. Filtros conservados, conteo visible y paginación incremental de 24 en 24 que evita dibujar cientos de retratos a la vez. Un toque abre la ficha completa; mercado comparte una lista legible. No altera datos ni motor.
 QA: búsqueda, ausencia de resultados, acceso a ficha y paginación en tres modos; regresión 54 pantallas y avance de siete días válido.
+
+## Iteración 5/10 — v1.5 · Cara a cara
+Arena con retratos vivos de ambos contendientes, clase, PWR, ELO y registro, sobre el escenario real; botones de combate con jerarquía clara. El adversario se recalcula al cambiar al primer gladiador: nunca se permite elegir el mismo dos veces. Corona solo con su titular activo o vacante y misma clase (el texto anterior lo anunciaba pero el selector no lo garantizaba). Se conserva la simulación y repetición original.
+QA: combinación de título válida e inválida, exclusión de duplicado, combate real registrado una sola vez, repetición hasta final sin duplicar resultado, integridad de estado, regresión 54 pantallas.

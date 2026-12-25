@@ -97,3 +97,25 @@
 .roster-more[hidden]{display:none}
 @media(max-width:1100px){.roster-ledger{grid-template-columns:1fr}}
 @media(max-width:760px){.ledger-fighter{grid-template-columns:55px minmax(0,1fr) 36px 62px;gap:5px;min-height:76px;padding:4px}.ledger-fighter:nth-child(even){background:#d9c492}.ledger-fighter:nth-child(odd){background:#e6d3a5}.ledger-portrait{height:61px}.ledger-name strong{font-size:12px}.ledger-name small,.ledger-status{font-size:9px}.ledger-rating b{font-size:24px}.ledger-record{font-size:10px}}
+
+/* Edición 1.5 · cara a cara de arena */
+.arena-programme{aspect-ratio:auto!important;background:#3d2c19 url('assets/arena.webp') center/cover;border-radius:0;border-bottom:0;box-shadow:none;padding:17px 10px 12px;}
+.arena-vs{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:end;gap:6px;position:relative;z-index:2}
+.arena-challenger{text-align:center;background:#e6d3a5e8;color:#2d261a;padding:8px 7px;border-top:3px solid #aa7740;min-width:0;}
+.arena-challenger .arena-contender{display:block;width:100%;height:100px;image-rendering:pixelated;background:#b8a272;}
+.arena-challenger strong{font:700 15px/1.1 var(--serif);display:block;margin:6px 0 3px;overflow-wrap:anywhere}
+.arena-challenger small{display:block;font-size:10px;color:#625034}
+.arena-vs-seal{color:#f5dc9a;font:25px var(--serif);text-shadow:0 2px 6px black;text-align:center;align-self:center}
+.arena-numbers{display:flex;justify-content:center;gap:10px;margin:6px 0;border-top:1px solid #a48b56;padding-top:5px}
+.arena-numbers span{font-size:9px;color:#625034}
+.arena-numbers b{font:700 24px/1 var(--serif);color:#322617;display:block;}
+.duel-panel{border-radius:0;border-top:3px solid #aa7740;padding:14px;}
+.duel-panel .vs-layout{gap:7px;grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr)}
+.duel-panel .row.spread{display:flex;flex-direction:column;align-items:stretch}
+.duel-panel .actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}
+.duel-panel .actions button{min-height:44px;border-radius:0;}
+.duel-panel [data-action=fight-watch]{grid-column:1/-1;}
+.duel-panel .fighter-select{min-width:0;width:100%;font-size:12px}
+.win-banner{border:0;border-top:3px solid #aa7740;border-bottom:1px solid #a48b56;background:#e6d3a5;color:#2d261a}
+.win-banner h2,.win-banner p,.win-banner .eyebrow{color:#2d261a}
+@media(max-width:760px){.arena-programme{padding:10px 6px 8px}.arena-vs{grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr);gap:4px}.arena-challenger .arena-contender{height:80px}.arena-challenger strong{font-size:12px}.arena-vs-seal{font-size:19px}.arena-numbers b{font-size:21px}.duel-panel{padding:10px 6px}.duel-panel label{font-size:11px}}
