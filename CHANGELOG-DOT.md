@@ -15,3 +15,7 @@ QA: nueve accesos de inventario y un acceso directo en tres tamaños, modificaci
 ## Iteración 3/10 — v1.3 · Continuidad
 La portada muestra el último universo guardado con nombre, modo y fecha de Roma, y abre directamente esa partida. Una nueva partida se crea seleccionando modo y nombre; los demás parámetros se pliegan bajo opciones avanzadas, sin eliminar configuración ni cambiar reglas. Cada modo tiene su propio nombre inicial.
 QA: tres modos, configuración plegable, siete días de simulación, recarga y retorno exacto al día 7, integridad validada; 54 pantallas de regresión móvil.
+
+## Iteración 4/10 — v1.4 · Registro de gladiadores
+Listado sobre pergamino, retratos, nombre, escuela de combate, edad, disponibilidad, PWR y victorias/derrotas en renglones compactos. Filtros conservados, conteo visible y paginación incremental de 24 en 24 que evita dibujar cientos de retratos a la vez. Un toque abre la ficha completa; mercado comparte una lista legible. No altera datos ni motor.
+QA: búsqueda, ausencia de resultados, acceso a ficha y paginación en tres modos; regresión 54 pantallas y avance de siete días válido.

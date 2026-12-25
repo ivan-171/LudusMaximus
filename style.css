@@ -73,3 +73,27 @@
 .mode-choice strong{font-family:var(--serif);font-size:20px;margin:4px 0 8px}
 .mode-choice p{font-size:12px}
 @media(max-width:760px){.title-copy{padding:42px 0 25px}.title-copy h1{font-size:52px;line-height:.98}.title-copy .subtitle{font-size:19px}.title-copy>p{font-size:12px;max-width:28ch;margin:12px 0}.title-crest{bottom:42px}.title-menu{gap:4px}.li-last-resume>strong{font-size:22px}.li-last-resume .primary{min-height:44px}.mode-grid{gap:4px}.mode-choice{min-height:64px!important;padding:10px 9px!important}.mode-choice strong{font-size:16px}.mode-choice p{font-size:11px}}
+
+/* Edición 1.4 · registro de gladiadores, como tablilla de reclutamiento */
+.roster-ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;border-top:1px solid #b39b5b;}
+.roster-count{font-size:11px;color:#d4be86;padding:8px 0;font-weight:600;letter-spacing:.04em}
+.ledger-fighter{display:grid;grid-template-columns:72px minmax(0,1fr) 42px 71px;gap:6px;min-height:84px;align-items:center;text-align:left;background:#e6d3a5;color:#2d261a;border:0;border-bottom:1px solid #b29b6d;border-radius:0;padding:5px 7px;box-shadow:none}
+.ledger-fighter:nth-child(4n+3),.ledger-fighter:nth-child(4n+4){background:#d9c492}
+.ledger-fighter:hover{background:#f1ddaa;color:#2d261a;transform:none}
+.ledger-portrait{position:relative;background:#b8a272;height:68px;display:block;}
+.ledger-portrait canvas{width:100%;height:100%;image-rendering:pixelated;}
+.ledger-medal{position:absolute;top:3px;right:3px;width:18px;height:18px;image-rendering:pixelated}
+.ledger-name{display:block;min-width:0}
+.ledger-name strong{display:block;font:700 14px/1.1 var(--serif);overflow-wrap:anywhere}
+.ledger-name small{display:block;font-size:10px;color:#5e4d32;margin:3px 0}
+.ledger-status{font-size:10px;font-weight:700;color:#685233;}
+.ledger-status.ready{color:#2c5226}.ledger-status.hurt{color:#8f2f25}
+.ledger-rating{border-left:1px solid #aa9566;padding-left:4px;text-align:center;}
+.ledger-rating b{font:700 26px/1 var(--serif);display:block;color:#2d261a}
+.ledger-rating small{font-size:9px;color:#6b542d}
+.ledger-record{text-align:right;font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ledger-record small{color:#5e4d32}
+.roster-more{width:100%;min-height:44px;margin:12px 0;border-radius:0;}
+.roster-more[hidden]{display:none}
+@media(max-width:1100px){.roster-ledger{grid-template-columns:1fr}}
+@media(max-width:760px){.ledger-fighter{grid-template-columns:55px minmax(0,1fr) 36px 62px;gap:5px;min-height:76px;padding:4px}.ledger-fighter:nth-child(even){background:#d9c492}.ledger-fighter:nth-child(odd){background:#e6d3a5}.ledger-portrait{height:61px}.ledger-name strong{font-size:12px}.ledger-name small,.ledger-status{font-size:9px}.ledger-rating b{font-size:24px}.ledger-record{font-size:10px}}
