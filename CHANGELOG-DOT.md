@@ -11,3 +11,7 @@ Siguientes prioridades: escena de la escuela y controles diegéticos, portada y 
 ## Iteración 2/10 — v1.2 · Tabula aedificiorum
 Escena del ludus con placas de bronce numeradas, no recuadros flotantes ni rombos. Inventario visual de instalaciones como inscripción sobre pergamino, cada acceso abre la ficha correspondiente. Nivel en números romanos, título y disponibilidad reales de la escuela y coste de mejora intacto.
 QA: nueve accesos de inventario y un acceso directo en tres tamaños, modificación real de nivel y tesorería; regresión de nueve secciones en los tres modos y dos móviles. Sin cambiar motor ni guardados.
+
+## Iteración 3/10 — v1.3 · Continuidad
+La portada muestra el último universo guardado con nombre, modo y fecha de Roma, y abre directamente esa partida. Una nueva partida se crea seleccionando modo y nombre; los demás parámetros se pliegan bajo opciones avanzadas, sin eliminar configuración ni cambiar reglas. Cada modo tiene su propio nombre inicial.
+QA: tres modos, configuración plegable, siete días de simulación, recarga y retorno exacto al día 7, integridad validada; 54 pantallas de regresión móvil.
