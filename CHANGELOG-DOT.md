@@ -23,3 +23,7 @@ QA: búsqueda, ausencia de resultados, acceso a ficha y paginación en tres modo
 ## Iteración 5/10 — v1.5 · Cara a cara
 Arena con retratos vivos de ambos contendientes, clase, PWR, ELO y registro, sobre el escenario real; botones de combate con jerarquía clara. El adversario se recalcula al cambiar al primer gladiador: nunca se permite elegir el mismo dos veces. Corona solo con su titular activo o vacante y misma clase (el texto anterior lo anunciaba pero el selector no lo garantizaba). Se conserva la simulación y repetición original.
 QA: combinación de título válida e inválida, exclusión de duplicado, combate real registrado una sola vez, repetición hasta final sin duplicar resultado, integridad de estado, regresión 54 pantallas.
+
+## Iteración 6/10 — v1.6 · Tesorería
+Acceso desde el saldo en cabecera, libro de cuentas legible y previsión del próximo cierre calculada exactamente como el motor para Dominus y Promotor (sin contar premios/fichajes hipotéticos). Separa ingresos, gastos, saldo neto y desglose; Crónicas no confunde presupuesto gestionable con observación. Registros existentes sin modificar.
+QA: 30 días en cada modo, estado validado, cuentas reales disponibles, pronóstico visible, navegación de regresión 54 pantallas.
