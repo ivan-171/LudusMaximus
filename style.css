@@ -36,3 +36,22 @@
  .topbar{gap:6px}.brand{min-width:0}.brand small{max-width:102px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .resources b{font-variant-numeric:tabular-nums}
 }
+
+/* Edición 1.2 · escuela romana: señales de bronce, no etiquetas flotantes */
+.roman-pin{min-width:40px!important;width:40px;height:40px;min-height:40px!important;padding:0!important;border:2px solid #e8ce89;border-radius:50%!important;background:#543d20;box-shadow:0 2px 6px #0008,inset 0 0 0 2px #2b2117;display:grid;place-items:center;backdrop-filter:none;color:#f8e5bb;}
+.roman-pin span{font-family:var(--serif);font-size:14px;letter-spacing:0;font-weight:700;line-height:1}
+.roman-pin.upgraded{background:#713e27;box-shadow:0 2px 6px #0008,inset 0 0 0 2px #3a2117}
+.roman-pin:hover,.roman-pin:focus-visible{background:#a87334;transform:translate(-50%,-50%);outline:2px solid #ffebac;outline-offset:1px}
+.facility-index{margin-top:0;background:#e6d3a5;color:#2d261a;border-bottom:3px solid #aa7740;padding:12px}
+.facility-head{border-bottom:1px solid #9a845a;padding-bottom:7px;display:flex;flex-direction:column;gap:3px;}
+.facility-head strong{font-family:var(--serif);font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.facility-head span{font-size:10px;color:#625034}
+.facility-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}
+.facility-grid .facility-line{color:#2d261a;box-shadow:none;background:transparent;border:0;border-bottom:1px solid #b39c6f;border-radius:0;text-align:left;display:grid;grid-template-columns:29px minmax(0,1fr) 22px;gap:5px;align-items:center;font-size:12px;min-height:45px;padding:4px 0}
+.facility-num{font-family:var(--serif);color:#795223;font-size:12px;letter-spacing:0}
+.facility-line b{font-family:var(--serif);font-size:13px;text-align:right}
+.facility-grid .facility-line:hover{background:#ccb987}
+.facility-stamp{background:#e6d3a5;color:#38251a;display:flex;align-items:center;gap:15px;padding:10px 12px;border-left:4px solid #996733;margin:16px 0;}
+.facility-stamp b{font:40px var(--serif);line-height:1}.facility-stamp span{font-size:11px;letter-spacing:.07em;color:#654525;font-weight:700}
+.school-scene:has(.roman-pin){border-radius:0;border-bottom:none;box-shadow:none}
+@media(max-width:760px){.roman-pin{width:37px!important;height:37px;min-width:37px!important;min-height:37px!important}.roman-pin span{font-size:12px}.facility-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}.facility-grid .facility-line{grid-template-columns:24px minmax(0,1fr) 17px;font-size:11px;min-height:44px}.facility-index{padding:10px 8px}}

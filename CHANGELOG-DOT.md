@@ -7,3 +7,7 @@ Barra de móvil fija con cuatro secciones principales y menú romano para las ci
 QA: 54 pantallas (9 secciones × 3 modos × 2 tamaños), gesto lateral real emulado, 7 días de juego y validación de estado por modo/tamaño. Motor: 360 días en cada modo, 357 combates por mundo, exportación/importación válidas. Chrome emulado, no iPhone físico.
 
 Siguientes prioridades: escena de la escuela y controles diegéticos, portada y continuidad por modo, fichas, arena, economía, calendario y crónicas, ciclos y relaciones, auditoría de guardados y flujo completo. Prioridad visual: que parezca un videojuego romano, no una colección de tarjetas y textos de IA.
+
+## Iteración 2/10 — v1.2 · Tabula aedificiorum
+Escena del ludus con placas de bronce numeradas, no recuadros flotantes ni rombos. Inventario visual de instalaciones como inscripción sobre pergamino, cada acceso abre la ficha correspondiente. Nivel en números romanos, título y disponibilidad reales de la escuela y coste de mejora intacto.
+QA: nueve accesos de inventario y un acceso directo en tres tamaños, modificación real de nivel y tesorería; regresión de nueve secciones en los tres modos y dos móviles. Sin cambiar motor ni guardados.
