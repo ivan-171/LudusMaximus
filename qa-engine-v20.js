@@ -1,0 +1,3 @@
+const LI=require('./engine.js'),assert=require('node:assert/strict'),fs=require('node:fs');let out=[];
+for(const mode of ['dominus','promotor','cronicas']){for(const seed of ['ROMA-171','AUDIT-26']){const w=LI.createWorld({...LI.DEFAULT,mode,seed});let prev=0;for(let i=0;i<10;i++){LI.advance(w,360);assert(LI.validate(w));assert(w.stats.bouts>=prev);prev=w.stats.bouts;}const raw=LI.exportSave(w);assert.deepEqual(LI.importSave(raw),w);out.push({mode,seed,days:w.day,bouts:w.stats.bouts,fighters:w.fighters.length,seasons:w.seasons.length,valid:true,saveBytes:Buffer.byteLength(raw)});console.log(mode,seed,w.day,w.stats.bouts);}}
+fs.writeFileSync('qa-engine-v20.json',JSON.stringify(out,null,2))

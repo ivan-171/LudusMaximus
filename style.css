@@ -213,3 +213,18 @@
 .ann-row button{min-width:44px;min-height:44px;padding:3px;background:transparent;color:#654525;border:0;border-radius:0;box-shadow:none;font-size:11px}
 .ann-row[role=button]{cursor:pointer}
 @media(max-width:350px){.ann-row{grid-template-columns:73px minmax(0,1fr) 40px;font-size:11px;gap:5px}.ann-row time{font-size:9px}.ann-row button{min-width:40px}}
+
+/* Edición 2.0 — cierre: el indicador debe representar un guardado real */
+.save-state.save-error{background:#d85d40!important}
+.resources .date #save-label{white-space:nowrap}
+@media(max-width:350px){.topbar .brand small{max-width:76px}.resources .date #save-label{font-size:7px}.resources .finance-link b{font-size:11px}}
+@media(max-height:500px) and (max-width:1100px) and (orientation:landscape){
+ .sidebar{display:none!important}.game{display:block;padding-bottom:58px}.main{padding:10px 20px}.topbar{height:48px}
+ .ludus-mobile{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:#211e18;border-top:2px solid #9f7849;padding:0 12px env(safe-area-inset-bottom);min-height:53px}
+ .ludus-mobile button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;border-radius:0!important;min-height:49px;min-width:0;background:transparent;color:#c5b697;font-size:10px;padding:3px 0;position:relative;box-shadow:none}
+ .ludus-mobile button[aria-current=page]{color:#ffe0a2;background:#352d1e}
+ .ludus-mobile svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+ .tabula-menu{grid-template-columns:repeat(2,minmax(0,1fr))}
+ dialog{max-height:95dvh}
+}
+@media(min-width:761px) and (min-height:501px){.sidebar{overflow-y:auto;max-height:calc(100dvh - 72px);}}

@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "dominus",
+    "seed": "ROMA-171",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 234,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2523290
+  },
+  {
+    "mode": "dominus",
+    "seed": "AUDIT-26",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 252,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2555059
+  },
+  {
+    "mode": "promotor",
+    "seed": "ROMA-171",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 262,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2588868
+  },
+  {
+    "mode": "promotor",
+    "seed": "AUDIT-26",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 259,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2592762
+  },
+  {
+    "mode": "cronicas",
+    "seed": "ROMA-171",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 262,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2566024
+  },
+  {
+    "mode": "cronicas",
+    "seed": "AUDIT-26",
+    "days": 3600,
+    "bouts": 3598,
+    "fighters": 259,
+    "seasons": 10,
+    "valid": true,
+    "saveBytes": 2569918
+  }
+]
