@@ -35,3 +35,7 @@ QA: programados dos duelos independientes para la misma fecha futura desde el ca
 ## Iteración 8/10 — v1.8 · Linajes y crónicas personales
 Expedientes con retrato sobre pergamino, estadísticas y vínculos agrupados por gladiador (evita mostrar un adversario y rival duplicados). Cuenta únicamente duelos directos reales; nombres enlazan con el expediente de su contraparte. Hitos de escuela, corona, lesiones, mentoría, rivalidad y retirada en orden cronológico inverso, con fechas reales.
 QA: un mes de evolución, relaciones reales, navegación al gladiador conectado, cronología ordenada, estado válido y regresión 54 pantallas.
+
+## Iteración 9/10 — v1.9 · Annales
+Archivo de crónicas y actas con búsqueda de nombres, año, tipo de evento y paginación incremental. Actas permanentes consultables en cualquier año (no solo últimas 150), noticias conservadas marcadas como máximo 500 según motor. Corrige pestaña de historial activa al volver desde otra pantalla. No inventa datos perdidos.
+QA: 720 días de simulación reales, índice de noticias, búsqueda vacía, paginación de actas, filtro por año, acta histórica y anales de los dos años; regresión 54 pantallas.

@@ -195,3 +195,21 @@
 .career-entry>b{font-family:var(--serif);font-size:12px}
 .career-entry p{grid-column:2;margin:0;}
 @media(max-width:760px){.dossier-name{font-size:26px}.profile-hero{min-height:125px;max-height:150px}.profile-hero canvas{height:150px}.profile-layout aside .stat-grid{margin-top:0!important}.profile-layout aside .stat b{font-size:23px}.profile-layout aside .divider{margin:8px 0}.profile-layout .tabs{margin:8px 0}.career-entry{grid-template-columns:75px minmax(0,1fr)}}
+
+/* Edición 1.9 · Annales: archivo con índice */
+.annales-cover{background:#e6d3a5;color:#2d261a;border-bottom:3px solid #aa7740;padding:13px 12px;}
+.annales-cover span{display:block;color:#654525;font-size:10px;font-weight:700;letter-spacing:.13em}
+.annales-cover b{display:block;font:700 45px/1.05 var(--serif);margin:4px 0;}
+.annales-cover small{font-size:11px;color:#625034}
+.annales-filter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:10px 0}
+.annales-filter input{grid-column:1/-1}
+.annales-filter input,.annales-filter select{min-width:0;width:100%;margin:0;border-radius:0;font-size:13px}
+.ann-count{font-size:11px;color:#d4be86;padding:7px 0}
+.ann-row{display:grid;grid-template-columns:84px minmax(0,1fr) 44px;gap:7px;align-items:center;background:#e6d3a5;color:#2d261a;border-bottom:1px solid #ad925e;padding:9px 5px;font-size:12px;min-height:53px;}
+.ann-row:nth-child(even){background:#d9c492;}
+.ann-row time{display:block;font-size:10px;font-weight:700;white-space:nowrap}
+.ann-row small{display:block;font-size:10px;color:#625034}
+.ann-row b{text-align:right;font-size:19px;color:#654525}
+.ann-row button{min-width:44px;min-height:44px;padding:3px;background:transparent;color:#654525;border:0;border-radius:0;box-shadow:none;font-size:11px}
+.ann-row[role=button]{cursor:pointer}
+@media(max-width:350px){.ann-row{grid-template-columns:73px minmax(0,1fr) 40px;font-size:11px;gap:5px}.ann-row time{font-size:9px}.ann-row button{min-width:40px}}
