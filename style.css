@@ -9,3 +9,30 @@
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 @media(max-width:760px){#toast{bottom:83px;padding:10px 15px;font-size:11px;max-width:calc(100% - 28px)}.hotspot{min-height:33px}.profile-layout{margin-top:14px}}
+
+/* Edición 1.1 · tabula: navigation designed around the arena */
+.ludus-mobile{display:none}
+.tabula-menu{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin:16px 0}
+.tabula-menu button{display:grid;grid-template-columns:29px minmax(0,1fr) 12px;align-items:center;text-align:left;gap:8px;min-height:54px;background:transparent;border:0;border-bottom:1px solid #aa87565b;border-radius:0;padding:7px 3px}
+.tabula-menu button span:first-child{font-family:var(--serif);font-size:17px;color:#c79b61}
+.tabula-menu button b{font-size:13px;font-weight:600}
+.tabula-menu button.selected{border-left:3px solid #d2ad67;color:#f1d492}
+.title-copy .title-menu button{border-radius:0;min-height:48px;box-shadow:none;padding:12px 14px;text-align:left;}
+.title-copy h1{letter-spacing:.015em}
+.page-head h1{letter-spacing:0}
+.page-head p{max-width:45ch}
+@media(max-width:760px){
+ .sidebar{display:none!important}.game{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .ludus-mobile{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:#211e18;border-top:2px solid #9f7849;padding:0 5px env(safe-area-inset-bottom);min-height:64px}
+ .ludus-mobile button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-radius:0!important;min-width:0;min-height:61px;background:transparent;color:#c5b697;font-size:10px;padding:5px 0;position:relative;box-shadow:none}
+ .ludus-mobile button[aria-current=page]{color:#ffe0a2;background:#352d1e}
+ .ludus-mobile button[aria-current=page]:before{content:'';position:absolute;top:0;width:68%;height:2px;background:#d2ad67}
+ .ludus-mobile svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+ .main{touch-action:pan-y pinch-zoom}
+ .fighter-strip,.table-wrap,.tabs{touch-action:pan-x pan-y pinch-zoom}
+ .tabula-menu{grid-template-columns:1fr}.tabula-menu button{min-height:48px}
+ .title-copy .title-menu button{width:100%;font-size:15px}
+ .title-menu .quiet{border-bottom:1px solid #8e815c80}
+ .topbar{gap:6px}.brand{min-width:0}.brand small{max-width:102px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .resources b{font-variant-numeric:tabular-nums}
+}
