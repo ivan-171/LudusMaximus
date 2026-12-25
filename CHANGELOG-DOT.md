@@ -31,3 +31,7 @@ QA: 30 días en cada modo, estado validado, cuentas reales disponibles, pronóst
 ## Iteración 7/10 — v1.7 · Fasti Romani
 Calendario como pergamino romano: navegar meses sin avanzar el tiempo, volver al día actual, abrir cualquier fecha, programar desde el propio día y listar todas las competiciones si coinciden. Próximas citas ordenadas y salud según escuela, contratos o mundo; no añade eventos ficticios.
 QA: programados dos duelos independientes para la misma fecha futura desde el calendario, ambos visibles, regreso a hoy sin mover el día; estado válido y regresión 54 pantallas.
+
+## Iteración 8/10 — v1.8 · Linajes y crónicas personales
+Expedientes con retrato sobre pergamino, estadísticas y vínculos agrupados por gladiador (evita mostrar un adversario y rival duplicados). Cuenta únicamente duelos directos reales; nombres enlazan con el expediente de su contraparte. Hitos de escuela, corona, lesiones, mentoría, rivalidad y retirada en orden cronológico inverso, con fechas reales.
+QA: un mes de evolución, relaciones reales, navegación al gladiador conectado, cronología ordenada, estado válido y regresión 54 pantallas.

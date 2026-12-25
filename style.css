@@ -169,3 +169,29 @@
 .calendar-day-events button b{grid-column:2;grid-row:1/3;align-self:center;}
 .calendar-day-events button small{grid-column:1;color:#654525}
 @media(max-width:350px){.roman-calendar{padding:9px 5px}.calendar-month h3{font-size:16px}.roman-calendar .calendar-day{padding:4px 2px;font-size:10px}}
+
+/* Edición 1.8 · archivos personales y linajes reales */
+.dossier-name{font-family:var(--serif);font-size:32px;text-transform:uppercase;letter-spacing:0;line-height:1.04;}
+.profile-hero{background:#e6d3a5;border-radius:0;box-shadow:none;border:0;border-bottom:3px solid #aa7740;}
+.profile-hero .rating{color:#2d261a;}
+.profile-hero .rating small{color:#654525}
+.profile-layout aside .stat-grid{gap:0;background:#e6d3a5;color:#2d261a;border-bottom:3px solid #aa7740}
+.profile-layout aside .stat{background:transparent;border:0;border-right:1px solid #ad925e;padding:8px 5px}
+.profile-layout aside .stat:last-child{border:0}
+.profile-layout aside .stat b{color:#2d261a}
+.profile-layout aside .stat span{color:#625034}
+.relation-register{border-top:2px solid #aa7740}
+.relation-entry{width:100%;display:grid;grid-template-columns:58px minmax(0,1fr) 12px;gap:8px;align-items:center;text-align:left;background:#e6d3a5;color:#2d261a;border:0;border-bottom:1px solid #ad925e;border-radius:0;padding:7px;min-height:75px;}
+.relation-entry:nth-child(even){background:#d9c492}
+.relation-entry:hover{background:#f1ddaa;color:#2d261a}
+.relation-portrait{height:60px;width:58px;background:#b8a272;image-rendering:pixelated;}
+.relation-entry strong{font:700 14px/1.1 var(--serif);display:block}
+.relation-entry small,.relation-duels{display:block;color:#625034;font-size:10px;margin-top:3px;}
+.relation-duels{font-weight:700;color:#38602e}
+.career-register{border-top:2px solid #aa7740;background:#e6d3a5;color:#2d261a;}
+.career-entry{display:grid;grid-template-columns:80px minmax(0,1fr);gap:3px 8px;padding:8px 6px;border-bottom:1px solid #ad925e;font-size:11px}
+.career-entry:nth-child(even){background:#d9c492}
+.career-entry>span{font-size:10px;color:#625034}
+.career-entry>b{font-family:var(--serif);font-size:12px}
+.career-entry p{grid-column:2;margin:0;}
+@media(max-width:760px){.dossier-name{font-size:26px}.profile-hero{min-height:125px;max-height:150px}.profile-hero canvas{height:150px}.profile-layout aside .stat-grid{margin-top:0!important}.profile-layout aside .stat b{font-size:23px}.profile-layout aside .divider{margin:8px 0}.profile-layout .tabs{margin:8px 0}.career-entry{grid-template-columns:75px minmax(0,1fr)}}
