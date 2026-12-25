@@ -27,3 +27,7 @@ QA: combinación de título válida e inválida, exclusión de duplicado, combat
 ## Iteración 6/10 — v1.6 · Tesorería
 Acceso desde el saldo en cabecera, libro de cuentas legible y previsión del próximo cierre calculada exactamente como el motor para Dominus y Promotor (sin contar premios/fichajes hipotéticos). Separa ingresos, gastos, saldo neto y desglose; Crónicas no confunde presupuesto gestionable con observación. Registros existentes sin modificar.
 QA: 30 días en cada modo, estado validado, cuentas reales disponibles, pronóstico visible, navegación de regresión 54 pantallas.
+
+## Iteración 7/10 — v1.7 · Fasti Romani
+Calendario como pergamino romano: navegar meses sin avanzar el tiempo, volver al día actual, abrir cualquier fecha, programar desde el propio día y listar todas las competiciones si coinciden. Próximas citas ordenadas y salud según escuela, contratos o mundo; no añade eventos ficticios.
+QA: programados dos duelos independientes para la misma fecha futura desde el calendario, ambos visibles, regreso a hoy sin mover el día; estado válido y regresión 54 pantallas.

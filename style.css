@@ -147,3 +147,25 @@
 .finance-table-entry small{display:block;color:#654525;font-size:9px}
 .finance-table-entry>*:not(:first-child),.finance-table-head>*:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:760px){.resources .finance-link{padding-right:3px;font-size:13px}.resources .finance-link small{font-size:7px}.finance-total strong{font-size:38px}.finance-estimate-grid b{font-size:16px}.finance-table-head,.finance-table-entry{grid-template-columns:minmax(0,1fr) 66px 54px}}
+
+/* Edición 1.7 · fasti romani, agenda real del imperio */
+.roman-calendar{background:#e6d3a5;color:#2d261a;border-radius:0;border-bottom:3px solid #aa7740;padding:13px 10px}
+.calendar-month{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px;align-items:center;text-align:center;border-bottom:1px solid #9a845a;padding-bottom:7px;}
+.calendar-month h3{font:700 19px/1.1 var(--serif);color:#322617;margin:3px 0;}
+.calendar-month>button,.calendar-month [data-cal-today]{background:transparent;color:#654525;border:0;border-radius:0;box-shadow:none;min-height:44px;}
+.calendar-month>button{font-size:26px;line-height:1;padding:2px}
+.calendar-month [data-cal-today]{font-size:10px;min-height:34px;padding:3px 0;}
+.roman-calendar .calendar-grid{gap:2px;margin:9px 0;}
+.roman-calendar .calendar-day{position:relative;display:flex;flex-direction:column;text-align:left;justify-content:flex-start;align-items:flex-start;background:#d9c492;color:#2d261a;border:0;border-radius:0;min-height:44px;padding:6px 4px;box-shadow:none;font-weight:700;aspect-ratio:auto}
+.roman-calendar .calendar-day.weekly:after{background:#42612d;width:5px;height:5px;bottom:5px;right:5px}
+.roman-calendar .calendar-day.event{background:#944839;color:#fff4d8}
+.roman-calendar .calendar-day.event small{color:#fff4d8;line-height:1.05;font-size:9px;white-space:normal;overflow-wrap:anywhere}
+.roman-calendar .calendar-day.current{outline:2px solid #795223;outline-offset:-2px;background:#f2dfa7;color:#2d261a}
+.roman-calendar .calendar-day.current.event small{color:#2d261a}
+.calendar-legend{display:flex;gap:7px;flex-wrap:wrap;font-size:10px;color:#625034;padding:6px 0;border-top:1px solid #9a845a}
+.calendar-legend span:nth-child(1){color:#42612d}.calendar-legend span:nth-child(2){color:#944839}
+.roman-calendar>.primary{width:100%;margin-top:7px;border-radius:0;background:#543d20;color:#f8e5bb}
+.calendar-day-events button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px;width:100%;text-align:left;background:#e6d3a5;color:#2d261a;border:0;border-bottom:1px solid #a48b56;border-radius:0;padding:10px 8px;min-height:48px}
+.calendar-day-events button b{grid-column:2;grid-row:1/3;align-self:center;}
+.calendar-day-events button small{grid-column:1;color:#654525}
+@media(max-width:350px){.roman-calendar{padding:9px 5px}.calendar-month h3{font-size:16px}.roman-calendar .calendar-day{padding:4px 2px;font-size:10px}}
